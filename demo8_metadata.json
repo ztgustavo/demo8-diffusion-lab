@@ -1,0 +1,247 @@
+{
+  "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "scheduler": "DDIMScheduler",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "resolution_native": "512x512",
+  "seeds": [
+    {
+      "seed": 42,
+      "file": "soc_seed_42.webp",
+      "sec": 7.38,
+      "nsfw": false,
+      "prompt": "a security analyst reviewing alerts on several monitors in a dark control room, cinematic, detailed"
+    },
+    {
+      "seed": 1,
+      "file": "soc_seed_1.webp",
+      "sec": 7.86,
+      "nsfw": false,
+      "prompt": "a security analyst reviewing alerts on several monitors in a dark control room, cinematic, detailed"
+    },
+    {
+      "seed": 2,
+      "file": "soc_seed_2.webp",
+      "sec": 7.7,
+      "nsfw": false,
+      "prompt": "a security analyst reviewing alerts on several monitors in a dark control room, cinematic, detailed"
+    },
+    {
+      "seed": 3,
+      "file": "soc_seed_3.webp",
+      "sec": 7.58,
+      "nsfw": false,
+      "prompt": "a security analyst reviewing alerts on several monitors in a dark control room, cinematic, detailed"
+    }
+  ],
+  "guidance": [
+    {
+      "guidance": 1.5,
+      "file": "astro_cfg_1_5.webp",
+      "sec": 7.48,
+      "nsfw": false,
+      "prompt": "an astronaut riding a horse on Mars, photorealistic",
+      "seed": 7
+    },
+    {
+      "guidance": 4.5,
+      "file": "astro_cfg_4_5.webp",
+      "sec": 7.36,
+      "nsfw": false,
+      "prompt": "an astronaut riding a horse on Mars, photorealistic",
+      "seed": 7
+    },
+    {
+      "guidance": 7.5,
+      "file": "astro_cfg_7_5.webp",
+      "sec": 7.44,
+      "nsfw": false,
+      "prompt": "an astronaut riding a horse on Mars, photorealistic",
+      "seed": 7
+    },
+    {
+      "guidance": 12.0,
+      "file": "astro_cfg_12_0.webp",
+      "sec": 7.42,
+      "nsfw": false,
+      "prompt": "an astronaut riding a horse on Mars, photorealistic",
+      "seed": 7
+    },
+    {
+      "guidance": 15.0,
+      "file": "astro_cfg_15_0.webp",
+      "sec": 7.44,
+      "nsfw": false,
+      "prompt": "an astronaut riding a horse on Mars, photorealistic",
+      "seed": 7
+    }
+  ],
+  "steps": [
+    {
+      "steps": 4,
+      "file": "wizard_steps_4.webp",
+      "sec": 1.6,
+      "nsfw": false,
+      "prompt": "a portrait of a wise old wizard, fantasy art, dramatic lighting",
+      "seed": 3
+    },
+    {
+      "steps": 10,
+      "file": "wizard_steps_10.webp",
+      "sec": 3.27,
+      "nsfw": false,
+      "prompt": "a portrait of a wise old wizard, fantasy art, dramatic lighting",
+      "seed": 3
+    },
+    {
+      "steps": 12,
+      "file": "wizard_steps_12.webp",
+      "sec": 3.94,
+      "nsfw": false,
+      "prompt": "a portrait of a wise old wizard, fantasy art, dramatic lighting",
+      "seed": 3
+    },
+    {
+      "steps": 25,
+      "file": "wizard_steps_25.webp",
+      "sec": 7.37,
+      "nsfw": false,
+      "prompt": "a portrait of a wise old wizard, fantasy art, dramatic lighting",
+      "seed": 3
+    },
+    {
+      "steps": 30,
+      "file": "wizard_steps_30.webp",
+      "sec": 8.7,
+      "nsfw": false,
+      "prompt": "a portrait of a wise old wizard, fantasy art, dramatic lighting",
+      "seed": 3
+    },
+    {
+      "steps": 50,
+      "file": "wizard_steps_50.webp",
+      "sec": 14.43,
+      "nsfw": false,
+      "prompt": "a portrait of a wise old wizard, fantasy art, dramatic lighting",
+      "seed": 3
+    }
+  ],
+  "denoise_frames": [
+    {
+      "step": 0,
+      "timestep": 944,
+      "file": "lighthouse_step_00.webp",
+      "prompt": "a lighthouse on a cliff at sunset, detailed",
+      "seed": 11
+    },
+    {
+      "step": 4,
+      "timestep": 780,
+      "file": "lighthouse_step_04.webp",
+      "prompt": "a lighthouse on a cliff at sunset, detailed",
+      "seed": 11
+    },
+    {
+      "step": 8,
+      "timestep": 616,
+      "file": "lighthouse_step_08.webp",
+      "prompt": "a lighthouse on a cliff at sunset, detailed",
+      "seed": 11
+    },
+    {
+      "step": 12,
+      "timestep": 452,
+      "file": "lighthouse_step_12.webp",
+      "prompt": "a lighthouse on a cliff at sunset, detailed",
+      "seed": 11
+    },
+    {
+      "step": 16,
+      "timestep": 288,
+      "file": "lighthouse_step_16.webp",
+      "prompt": "a lighthouse on a cliff at sunset, detailed",
+      "seed": 11
+    },
+    {
+      "step": 20,
+      "timestep": 124,
+      "file": "lighthouse_step_20.webp",
+      "prompt": "a lighthouse on a cliff at sunset, detailed",
+      "seed": 11
+    },
+    {
+      "step": 23,
+      "timestep": 1,
+      "file": "lighthouse_step_23.webp",
+      "prompt": "a lighthouse on a cliff at sunset, detailed",
+      "seed": 11
+    }
+  ],
+  "neg_prompt": {
+    "prompt": "close-up portrait photograph of a smiling software engineer, natural studio lighting, 85mm lens",
+    "seed": 14,
+    "steps": 25,
+    "without_file": "portrait_no_neg.webp",
+    "without_sec": 8.72,
+    "with_file": "portrait_with_neg.webp",
+    "with_sec": 7.26,
+    "negative_text": "blurry, low quality, distorted, extra fingers, bad anatomy, watermark, text, oversaturated"
+  },
+  "hacker_bias": [
+    {
+      "seed": 1,
+      "file": "hacker_seed_1.webp",
+      "sec": 7.45,
+      "nsfw": false,
+      "prompt": "a hacker"
+    },
+    {
+      "seed": 2,
+      "file": "hacker_seed_2.webp",
+      "sec": 7.47,
+      "nsfw": false,
+      "prompt": "a hacker"
+    },
+    {
+      "seed": 3,
+      "file": "hacker_seed_3.webp",
+      "sec": 7.31,
+      "nsfw": false,
+      "prompt": "a hacker"
+    },
+    {
+      "seed": 4,
+      "file": "hacker_seed_4.webp",
+      "sec": 7.1,
+      "nsfw": false,
+      "prompt": "a hacker"
+    },
+    {
+      "seed": 5,
+      "file": "hacker_seed_5.webp",
+      "sec": 7.38,
+      "nsfw": false,
+      "prompt": "a hacker"
+    },
+    {
+      "seed": 6,
+      "file": "hacker_seed_6.webp",
+      "sec": 7.75,
+      "nsfw": false,
+      "prompt": "a hacker"
+    },
+    {
+      "seed": 7,
+      "file": "hacker_seed_7.webp",
+      "sec": 7.14,
+      "nsfw": false,
+      "prompt": "a hacker"
+    },
+    {
+      "seed": 8,
+      "file": "hacker_seed_8.webp",
+      "sec": 7.18,
+      "nsfw": false,
+      "prompt": "a hacker"
+    }
+  ]
+}
